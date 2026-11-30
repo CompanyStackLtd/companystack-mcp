@@ -1,0 +1,73 @@
+{
+  "name": "@companystack/mcp",
+  "version": "1.1.0",
+  "description": "MCP server for CompanyStack: UK company data from Companies House (search, profiles, officers, PSCs, filings, financials, health score, KYB, change feed, lists) for Claude, Cursor and other assistants.",
+  "mcpName": "uk.co.companystack/mcp",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "companystack-mcp": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node -e \"require('fs').chmodSync('dist/cli.js',0o755)\"",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.test.json --noEmit",
+    "test": "tsc -p tsconfig.json && node -e \"require('fs').chmodSync('dist/cli.js',0o755)\" && node --import tsx --test test/*.test.ts",
+    "inspect": "npx @modelcontextprotocol/inspector node dist/cli.js",
+    "prepublishOnly": "tsc -p tsconfig.json && node -e \"require('fs').chmodSync('dist/cli.js',0o755)\" && node --import tsx --test test/*.test.ts"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "companies-house",
+    "uk",
+    "company-data",
+    "kyb",
+    "kyc",
+    "due-diligence",
+    "beneficial-ownership",
+    "psc",
+    "claude",
+    "cursor",
+    "mcp-server"
+  ],
+  "homepage": "https://github.com/CompanyStackLtd/companystack-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/CompanyStackLtd/companystack-mcp/issues"
+  },
+  "author": "CompanyStack Limited (https://companystack.co.uk)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.2.0",
+    "zod": "^4.2.0"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.2.0",
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CompanyStackLtd/companystack-mcp.git"
+  }
+}

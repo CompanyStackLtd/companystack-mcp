@@ -3,18 +3,48 @@
   "name": "uk.co.companystack/mcp",
   "title": "CompanyStack",
   "description": "UK company data, accounts, KYB verdicts, officers & alerts. Free tier or PAYG credits from £10.",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "websiteUrl": "https://companystack.co.uk/developers/mcp",
   "icons": [
     {
       "src": "https://companystack.co.uk/icon-512.png",
       "mimeType": "image/png",
-      "sizes": ["512x512"]
+      "sizes": [
+        "512x512"
+      ]
     },
     {
       "src": "https://companystack.co.uk/favicon.svg",
       "mimeType": "image/svg+xml",
-      "sizes": ["any"]
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/CompanyStackLtd/companystack-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@companystack/mcp",
+      "version": "1.1.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "COMPANYSTACK_API_KEY",
+          "description": "Your CompanyStack API key (starts with cs_). Create one free at https://companystack.co.uk/signup?product=api",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string",
+          "placeholder": "cs_..."
+        }
+      ]
     }
   ],
   "remotes": [
