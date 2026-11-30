@@ -16,6 +16,8 @@ Two ways to use it:
 
 You need a CompanyStack API key (it starts with `cs_`). [Sign up free](https://companystack.co.uk/signup?product=api), then create a key on the [API keys page](https://companystack.co.uk/dashboard/keys) and copy it: we show each key once.
 
+You can try the hosted server before you have a key: it lists every tool, and `search_companies` and `get_company` answer 10 free calls a day per network (reset at 00:00 UTC; search returns the first page only). The `get_started` tool opens an account by email when you want more: the key is shown to you on the website, never to the assistant. [How the server works without a key](https://companystack.co.uk/developers/mcp#without-a-key).
+
 ## Set up
 
 ### Claude Code
@@ -142,7 +144,7 @@ Or use the hosted server:
 
 Results come back as compact JSON text, and as `structuredContent` matching each tool's `outputSchema`.
 
-What each plan includes, and its request limits, is on the [pricing page](https://companystack.co.uk/pricing?product=api). Every tool call is one API request against your plan's quota, the same as calling the REST API directly. An account with pay-as-you-go credits can also call tools its plan does not include: each successful call uses 1, 3 or 5 credits, and a failed call uses none. The one exception: `add_companies_to_list` without a `list_id` makes two (it finds or creates your default list first).
+What each plan includes, and its request limits, is on the [pricing page](https://companystack.co.uk/pricing?product=api). Every tool call is one API request against your plan's quota, the same as calling the REST API directly. An account with pay-as-you-go credits (prepaid, from £10 for 1,000 credits, with no monthly plan) can also call tools its plan does not include: each successful call uses 1, 3 or 5 credits, and a failed call uses none. [How credits work](https://companystack.co.uk/developers/mcp#payg). The one exception: `add_companies_to_list` without a `list_id` makes two (it finds or creates your default list first).
 
 ## Example prompts
 
