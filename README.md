@@ -3,6 +3,7 @@
 [![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-uk.co.companystack%2Fmcp-4f46e5)](https://registry.modelcontextprotocol.io/v0/servers?search=uk.co.companystack)
 [![Endpoint](https://img.shields.io/badge/Endpoint-api.companystack.co.uk%2Fmcp-059669)](https://companystack.co.uk/developers/mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-slate)](./LICENSE)
+[![CompanyStack MCP connector](https://glama.ai/mcp/connectors/uk.co.companystack/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.companystack/mcp)
 
 **Live UK company intelligence from Companies House for software agents, IDEs, and developer workflows.**
 
