@@ -1,4 +1,4 @@
-# CompanyStack MCP server
+# CompanyStack MCP server: Companies House data for Claude, Cursor and other assistants
 
 <!-- mcp-name: uk.co.companystack/mcp -->
 
@@ -7,7 +7,9 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-slate)](./LICENSE)
 [![CompanyStack MCP connector](https://glama.ai/mcp/connectors/uk.co.companystack/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/uk.co.companystack/mcp)
 
-An [MCP](https://modelcontextprotocol.io) server that gives Claude, Cursor and other assistants access to UK company data from Companies House through the [CompanyStack API](https://companystack.co.uk/docs): company search and profiles, officers, persons with significant control, filing history, financials parsed from filed accounts, a health score, KYB checks, a register change feed, new incorporations, creditor and payment-risk checks, and your saved company lists. It exposes the same 23 tools as the hosted server.
+An [MCP](https://modelcontextprotocol.io) server that gives Claude, Cursor and other assistants access to UK company data from Companies House through the [CompanyStack API](https://companystack.co.uk/docs) (CoIntel™ by CompanyStack): company search and profiles, officers, persons with significant control, filing history, financials parsed from filed accounts, a health score, KYB checks, a register change feed, new incorporations, creditor and payment-risk checks, and your saved company lists. It exposes the same 23 tools as the hosted server.
+
+**Who uses it.** Anyone who asks an assistant about UK companies and wants the answer from the register and filed accounts, with the company number to check it against: credit controllers, accountants, analysts and sales teams, and developers giving their own agents UK company tools.
 
 Two ways to use it:
 
@@ -215,6 +217,14 @@ Current prices and limits: [companystack.co.uk/pricing](https://companystack.co.
 - OpenAPI specification: https://api.companystack.co.uk/openapi.json
 - `llms.txt`: https://companystack.co.uk/llms.txt
 - Support: support@companystack.co.uk
+
+## Other ways to use the same data
+
+- In code: the [Python client](https://github.com/CompanyStackLtd/companystack-python) and the [JavaScript and TypeScript client](https://github.com/CompanyStackLtd/companystack-js) cover the whole API, including figures from filed accounts, health scores, KYB checks and the register change feed.
+- In an assistant: the MCP server (this repository) for Claude, Cursor and other MCP clients.
+- In an agent framework: [LangChain tools](https://github.com/CompanyStackLtd/langchain-companystack), [CrewAI tools](https://github.com/CompanyStackLtd/crewai-companystack) and a [Composio toolkit](https://github.com/CompanyStackLtd/composio-companystack).
+- Without code: [n8n nodes](https://github.com/CompanyStackLtd/n8n-nodes-companystack) and [Clay recipes](https://github.com/CompanyStackLtd/companystack-clay).
+- How this differs from the Companies House API: [the comparison](https://companystack.co.uk/compare/companies-house).
 
 ## About the data
 
